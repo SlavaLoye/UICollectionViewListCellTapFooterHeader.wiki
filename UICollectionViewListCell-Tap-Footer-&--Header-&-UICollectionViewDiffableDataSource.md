@@ -15,23 +15,18 @@ The code represents the implementation of a user interface using UIKit component
 - The application represents list management, where each section has an expandable header and one list item.
 - The entire data management and collection update mechanism is implemented using the UICollectionViewDiffableDataSource class.
 
-# Section 1:
 - Implementation of the `didTapDisclosureButton` method, which handles taps on the expandable section header.
 - When the user taps on the header, the section state is checked, and the section footer is updated based on this state.
 
 `func didTapDisclosureButton(in cell: SectionCollectionViewCell, section: Int, state: UICellConfigurationState) `
 
-# Section 2:
 - Definition of static properties `sectionBackgroundDecorationElementKind` and `sectionFooterElementKind`, used in the collection layout.
 - Creation of a private struct `Item`, representing a list item, with a `title` field.
 
-
-# Section 3:
 - Definition of properties `dataSource` and `collectionView`, used for data management and list display, respectively.
 - `SectionCollectionViewCellDelegate` protocol to delegate handling of cell taps in the collection.
  `func didTapDisclosureButton(in cell: SectionCollectionViewCell, section: Int, state: UICellConfigurationState)`
 
-# Section 4:
 - `viewDidLoad` method, called when the view controller loads.
 - In this method, the view hierarchy, data source configuration, and initial data snapshot are applied.
 
@@ -39,27 +34,21 @@ The code represents the implementation of a user interface using UIKit component
 `configureDataSource()`
 `applySnapshot()`
 
-# Section 5:
 - Extension of `ViewController` with private methods for collection setup and layout.
 
-# Section 6:
 - `createLayout` method to create the collection layout configuration with sections and items.
 - Adding a background to sections using the `sectionBackgroundDecoration` element.
 
-
-# Section 7:
 - `configureHierarchy` method to configure the view hierarchy, including adding the collection to the main view.
 
 
-# Section 8:
 - `handleFooterTapped` handler, called when the section footer is tapped.
 - When the footer is tapped, the section expands or collapses, and the collection is updated with animation.
 
-# Section 9:
 - `configureDataSource` method to configure the collection data source using UICollectionViewDiffableDataSource.
 - In this method, cells and footers are defined for different types of collection items.
 
-# Section 10:
+
 - `applySnapshot` method to apply the initial data snapshot to the collection using UICollectionViewDiffableDataSource.
 - Sections are created, items are added, and the data snapshot is applied to each section.
 
@@ -69,7 +58,6 @@ The code represents the implementation of a user interface using UIKit component
 - The code utilizes the powerful UICollectionViewDiffableDataSource class for data management and collection updates with minimal code.
 
 
-(Slide 15)
 ### Thank you for your attention!
 ![Simulator Screenshot - iPhone 14 Pro - 2023-07-29 at 11 56 38](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader/assets/25619916/733a4480-e4d6-4350-bced-8d1f57473fc7)
 
