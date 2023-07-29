@@ -4,14 +4,14 @@ The code represents the implementation of a user interface using#  UIKit compone
 
  In summary, the code creates a dynamic and interactive list view with expandable sections, allowing users to view and interact with different items within each section. This user interface is implemented using UICollectionView and the powerful UICollectionViewDiffableDataSource to manage the data and update the collection efficiently.
 
+[# **GitHub Project UICollectionViewListCell ->>>** ](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader)
+
 ## "We have created a separate background for each section with its own data!"
 
 ### One of the project developers: Give the guy a star
 
 # Title: Description of Code for List Management User Interface using UICollectionViewDiffableDataSource.
 `private var dataSource: UICollectionViewDiffableDataSource<Int, Item>! = nil`
-
-[# **GitHub Project UICollectionViewListCell ->>>** ](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader)
 
 # Introduction:
 - This code is for an iOS application developed using the Swift programming language and the UIKit framework.
