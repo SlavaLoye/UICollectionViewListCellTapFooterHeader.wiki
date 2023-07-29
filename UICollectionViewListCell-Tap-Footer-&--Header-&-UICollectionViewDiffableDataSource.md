@@ -1,11 +1,12 @@
 ### Welcome to the UICollectionViewListCellTapFooterHeader wiki!
 
-The code represents the implementation of a user interface using UIKit components in a list management application. The application displays a list of sections, where each section has an expandable header and one list item. When the user taps on the section header, it expands or collapses, revealing or hiding the list item.
+The code represents the implementation of a user interface using#  UIKit components in a list management application. The application displays a list of sections, where each section has an expandable header and one list item. When the user taps on the section header, it expands or collapses, revealing or hiding the list item.
 
  In summary, the code creates a dynamic and interactive list view with expandable sections, allowing users to view and interact with different items within each section. This user interface is implemented using UICollectionView and the powerful UICollectionViewDiffableDataSource to manage the data and update the collection efficiently.
 
 ## "We have created a separate background for each section with its own data!"
-![Simulator Screenshot - iPhone 14 Pro - 2023-07-29 at 11 56 34](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader/assets/25619916/464dcd85-e552-42ed-9fc3-2d8b442ed171)
+
+### One of the project developers: Give the guy a star
 
 # Title: Description of Code for List Management User Interface using UICollectionViewDiffableDataSource.
 `private var dataSource: UICollectionViewDiffableDataSource<Int, Item>! = nil`
@@ -59,6 +60,8 @@ The code represents the implementation of a user interface using UIKit component
 
 
 ### Thank you for your attention!
+
+
 ![Simulator Screenshot - iPhone 14 Pro - 2023-07-29 at 11 56 38](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader/assets/25619916/733a4480-e4d6-4350-bced-8d1f57473fc7)
 
 
