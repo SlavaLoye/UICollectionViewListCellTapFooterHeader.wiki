@@ -11,6 +11,7 @@ The code represents the implementation of a user interface using#  UIKit compone
 # Title: Description of Code for List Management User Interface using UICollectionViewDiffableDataSource.
 `private var dataSource: UICollectionViewDiffableDataSource<Int, Item>! = nil`
 
+
 # Introduction:
 - This code is for an iOS application developed using the Swift programming language and the UIKit framework.
 - The application represents list management, where each section has an expandable header and one list item.
@@ -62,7 +63,9 @@ The code represents the implementation of a user interface using#  UIKit compone
 ### Thank you for your attention!
 
 
+https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader/assets/25619916/b083f458-bb60-496c-8efe-47ec0204c78c
+
+7a23aa5c2e)
+
 ![Simulator Screenshot - iPhone 14 Pro - 2023-07-29 at 11 56 38](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader/assets/25619916/733a4480-e4d6-4350-bced-8d1f57473fc7)
 
-
-![Simulator Screenshot - iPhone 14 Pro - 2023-07-29 at 11 56 44](https://github.com/SlavaLoye/UICollectionViewListCellTapFooterHeader/assets/25619916/60ceb0c7-aedc-4b98-a461-307a23aa5c2e)
