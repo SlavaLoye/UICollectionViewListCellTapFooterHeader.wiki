@@ -1,5 +1,5 @@
 ### Welcome to the UICollectionViewListCellTapFooterHeader wiki!
-Slava Loye & Belov Andrey
+Slava Loye & Andrey Belov
 
 
 The code represents the implementation of a user interface using#  UIKit components in a list management application. The application displays a list of sections, where each section has an expandable header and one list item. When the user taps on the section header, it expands or collapses, revealing or hiding the list item.
